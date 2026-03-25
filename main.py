@@ -79,7 +79,7 @@ while True:
 
     while True:
         response = client.chat.completions.parse(
-            model="gpt-4o",
+            model="openai/gpt-4o",
             response_format=MyOutputFormat,
             messages=message_history,
             max_tokens=500
